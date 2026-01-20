@@ -1,16 +1,67 @@
-# React + Vite
+# PraxiCall Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+PraxiCall est une application web moderne développée avec React et Vite, destinée à la gestion d'effectifs, d'engins et d'activités pour les équipes d'intervention des sapeurs pompiers.
 
-Currently, two official plugins are available:
+PraxiCall is a modern web application developed with React and Vite, designed for managing personnel, equipment and activities for fire brigade intervention teams.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Fonctionnalités principales
+- Tableau de bord interactif avec KPIs
+- Gestion des effectifs et des départs
+- Suivi des engins et de leur disponibilité
+- Filtres avancés pour la recherche
+- Roadmap et fonctionnalités à venir
 
-## React Compiler
+## 📁 Structure du projet
+```
+frontPraxiCall/
+├── public/                # Fichiers statiques
+├── src/
+│   ├── assets/            # Images et ressources
+│   ├── components/        # Composants réutilisables (cartes, header, footer...)
+│   ├── pages/             # Pages principales (dashboard, home...)
+│   └── MockData.js        # Données de test
+├── App.jsx                # Composant racine
+├── main.jsx               # Point d'entrée
+├── index.html             # Fichier HTML principal
+├── package.json           # Dépendances et scripts
+├── vite.config.js         # Configuration Vite
+└── README.md              # Ce fichier
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⚙️ Installation & Lancement
 
-## Expanding the ESLint configuration
+1. **Cloner le dépôt**
+	```bash
+	git clone https://github.com/Faizthi317/ProxiCall.git
+	cd frontPraxiCall
+	```
+2. **Installer les dépendances**
+	```bash
+	npm install
+	```
+3. **Lancer le serveur de développement**
+	```bash
+	npm run dev
+	```
+4. Accéder à l'application sur [http://localhost:5173](http://localhost:5173)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Scripts utiles
+- `npm run dev` : Démarre le serveur de développement
+- `npm run build` : Build de production
+- `npm run preview` : Prévisualisation du build
+
+## 📦 Dépendances principales
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+
+## ✨ Contribution
+Les contributions sont les bienvenues !
+1. Forkez le projet
+2. Créez une branche (`git checkout -b feature/ma-feature`)
+3. Commitez vos changements (`git commit -am 'feat: nouvelle fonctionnalité'`)
+4. Poussez la branche (`git push origin feature/ma-feature`)
+5. Ouvrez une Pull Request
+
+---
+
+**PraxiCall** – Gestion d'effectifs et d'engins simplifiée.
