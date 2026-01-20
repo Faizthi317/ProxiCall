@@ -1,0 +1,64 @@
+/* Footer (scoped) - minimal and responsive */
+.footer{
+  margin-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,.08);
+  background: color-mix(in oklab, var(--bg-soft, #0f172a) 80%, black 20%);
+  color: var(--muted);
+}
+
+.footer-inner{
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--gap, .6rem);
+  align-items: center;
+  padding: 1rem 1.2rem;
+}
+
+/* Brand block */
+.brand-inline{
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+/* Footer navigation */
+.footer nav{
+  display: flex;
+  gap: .8rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0;
+}
+.footer nav a{
+  color: var(--muted);
+  text-decoration: none;
+  padding: .25rem .4rem;
+  border-radius: .35rem;
+  transition: background .12s ease, color .12s ease;
+  font-weight: 600;
+}
+.footer nav a:hover{
+  color: var(--text);
+  background: rgba(255,255,255,.03);
+}
+
+/* Copyright / meta */
+.footer small{
+  color: var(--muted);
+  justify-self: end;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 720px){
+  .footer-inner{
+    grid-template-columns: 1fr;
+    row-gap: .5rem;
+    padding: .75rem 1rem;
+  }
+  .footer small{
+    justify-self: start;
+  }
+  .footer nav{
+    justify-content: flex-start;
+  }
+}

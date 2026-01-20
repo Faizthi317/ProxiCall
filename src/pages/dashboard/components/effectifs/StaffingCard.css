@@ -1,0 +1,22 @@
+.staffCard {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: .9rem;
+  padding: 1rem;
+}
+.staffTitle { font-weight: 700; margin-bottom: .6rem; }
+
+.staffStack { display: flex; flex-direction: column; gap: .6rem; }
+.staffGauge {
+  height: 10px; background: #0f1426; border-radius: 999px; overflow: hidden;
+  border: 1px solid rgba(255,255,255,.12);
+}
+.staffFill { height: 100%; background: linear-gradient(90deg, var(--primary), #6aa5ff); }
+
+.staffMuted { color: var(--muted); }
+.staffChips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.staffChip {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.08);
+  padding: .2rem .45rem; border-radius: .5rem; font-size: .85rem;
+}

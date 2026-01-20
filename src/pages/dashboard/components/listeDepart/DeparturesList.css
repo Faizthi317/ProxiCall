@@ -1,0 +1,24 @@
+.depsCard {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: .9rem;
+  padding: 1rem;
+}
+.depsTitle { font-weight: 700; margin-bottom: .6rem; }
+
+.depsList { list-style: none; margin: 0; padding: 0; }
+.depsItem {
+  display: flex; flex-direction: column; gap: .2rem;
+  padding: .6rem .2rem; border-bottom: 1px dashed rgba(255,255,255,.06);
+}
+.depsItem:last-child { border-bottom: none; }
+.depsMain { font-weight: 600; }
+.depsMeta { display: flex; align-items: center; gap: .4rem; color: var(--muted); }
+.depsSep { opacity: .6; }
+.depsDim { color: var(--muted); }
+
+/* Badge local */
+.depsBadge {
+  display:inline-block; font-size:.8rem; padding:.15rem .5rem; border-radius:.5rem;
+  background: rgba(245,158,11,.2); color:#ffe1a3; /* EN DÉPART */
+}

@@ -1,0 +1,16 @@
+.actCard {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: .9rem;
+  padding: 1rem;
+}
+.actTitle { font-weight: 700; margin-bottom: .6rem; }
+
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li {
+  display: grid; grid-template-columns: 14px 1fr; gap: .6rem;
+  align-items: flex-start; padding: .4rem 0;
+}
+.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--primary); margin-top: .3rem; }
+.tTitle { font-weight: 600; }
+.tSub { color: var(--muted); font-size: .85rem; }

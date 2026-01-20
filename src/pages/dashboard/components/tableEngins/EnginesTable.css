@@ -1,0 +1,29 @@
+.enginesCard {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: .9rem;
+  padding: 1rem;
+}
+.enginesTitle { font-weight: 700; margin-bottom: .6rem; }
+
+.enginesTable { display: grid; gap: .4rem; }
+.enginesHead, .enginesRow {
+  display: grid;
+  grid-template-columns: 1.1fr .8fr 1fr .7fr;
+  gap: .6rem; align-items: center;
+}
+.enginesHead {
+  font-size: .9rem; color: var(--muted);
+  padding-bottom: .2rem; border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.enginesRow { padding: .4rem 0; border-bottom: 1px dashed rgba(255,255,255,.06); }
+.enginesRow:last-child { border-bottom: none; }
+
+/* Badge local au composant */
+.badge {
+  display:inline-block; font-size:.8rem; padding:.15rem .5rem; border-radius:.5rem;
+  background:rgba(255,255,255,.08);
+}
+.badge.ok   { background: rgba(34,197,94,.18);  color:#a9f2c2; }
+.badge.warn { background: rgba(245,158,11,.2);  color:#ffe1a3; }
+.badge.ko   { background: rgba(239,68,68,.22); color:#ffb6b6; }
